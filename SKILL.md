@@ -2,6 +2,11 @@
 name: skill-vetter-cn
 version: "1.0.0"
 displayName: Skill 安全审查器
+display_name: Skill 安全审查器
+display_name_en: Skill Security Vetter (CN)
+author: liuyang326
+description_zh: 安装前静态审查任意 Skill 目录，检测危险命令、数据外传、硬编码密钥、提示词注入与权限过度，输出 0-100 风险评分和分级报告。
+description_en: Statically audit any Skill directory before installation. Detects dangerous commands, data exfiltration, hardcoded secrets, prompt injection, and excessive permissions; outputs a 0-100 risk score with graded reports.
 summary: "安装前静态审查任意 Skill 目录：检测危险命令、数据外传、硬编码密钥、提示词注入、权限过度，输出 0-100 风险评分与分级报告，零第三方依赖。"
 description: |-
   中文增强的 Skill 安全审查工具。通过静态规则扫描待安装的 Skill 目录（SKILL.md 及 scripts/references/assets 中的文本），检测远程代码执行、破坏性命令、数据外传、硬编码密钥、提示词注入、反弹 shell、动态执行、混淆代码、路径穿越与元数据缺失等风险，输出 0-100 风险评分和分级报告（终端/Markdown/JSON），并支持 --strict 作为 CI 门禁。Use when 用户要求"审查/检查这个 skill 安不安全"、"安装前看看有没有风险"、"扫描技能包"、"给 skill 做安全审计"、"skill 合规检查"，或准备安装来自第三方市场/GitHub 的 Skill 时。仅做静态分析，不执行被扫描代码。
